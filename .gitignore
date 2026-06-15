@@ -1,0 +1,16 @@
+# 大型图片数据目录
+提取结果_pic/
+中国彩陶总/
+pottery_cleaned_data/
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+
+# IDE
+.idea/
+
+# 系统文件
+.DS_Store
+Thumbs.db
